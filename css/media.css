@@ -1,0 +1,268 @@
+@media (max-width:1920px) {
+
+    .hero-section {
+        height: 735px;
+    }
+    
+    .about-left p{
+        font-size: 35px;
+        line-height: 45px;
+    }
+
+    .courses-title-and-text {
+        gap: 0px;
+        margin: 0 130px;    
+    }
+
+    .courses-title {
+        font-size: 90px;
+        line-height: 111px; 
+    }
+
+    .courses-image-container {
+        height: 375px;
+    }
+
+    .card-link {
+        margin-top: 25px;
+    }
+
+    .card-link p {
+        font-size: 30px;
+    }
+
+    .hero-section-page-2 {
+        height: 735px;
+    }
+
+    .hero-title-page-2  {
+        font-size: 120px;
+        margin-top: 80px;
+    }
+
+    .feauters {
+        grid-template-columns: 4.5fr 4fr 4.5fr;
+        gap: 16px;
+        padding: 40px 80px 0 80px;
+    }
+
+    .feauters-col {
+        gap: 16px;
+    }
+
+    .feauters-card-tall {
+        height: auto;
+        min-height: 420px;
+    }
+
+    .feauters-card-mid {
+        height: auto;
+        min-height: 400px;
+    }
+
+    .feauters-card-short {
+        height: auto;
+        min-height: 300px;
+    }
+
+    .feauters-card {
+        padding: 32px 28px;
+        gap: 28px;
+    }
+
+    .feauters-card-with-icons {
+        padding: 28px 28px;
+        gap: 20px;
+    }
+
+    .feauters-icons {
+        width: 40px;
+        height: 40px;
+        padding: 18px;
+    }
+
+    .feauters-card-icon-row-1 {
+        gap: 16px;
+        font-size: 16px;
+    }
+
+    .feauters-card-icon-row-2 {
+        gap: 16px;
+        margin-left: 50px;
+    }
+
+    .feauters-icons-text {
+        padding: 12px 24px;
+        font-size: 16px;
+    }
+
+    .feauters-card-icon-text-row {
+        gap: 12px;
+        margin-bottom: 14px;
+    }
+
+    .feauters-card-icon-text-row p {
+        font-size: 16px;
+    }
+
+    .feauters-card-icons-text {
+        font-size: 16px;
+    }
+
+    .feauters-card-title p {
+        font-size: 24px;
+    }
+
+    .feauters-card-text p {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    .CTA-page-3 {
+        padding: 75px 133px 0 133px;
+        width: 100%;
+    }
+
+    .courses-page-3 {
+        margin-top: -50px;
+    }
+
+    .hero-section-page-3 {
+        height: 735px;        
+    }
+}
+
+
+@media (max-width:768px) {
+
+    .hero-section {
+        height: 735px;
+    }
+    
+    .about-left p{
+        font-size: 35px;
+        line-height: 45px;
+    }
+
+    .courses-title-and-text {
+        gap: 0px;
+        margin: 0 130px;    
+    }
+
+    .courses-title {
+        font-size: 90px;
+        line-height: 111px; 
+    }
+
+    .courses-image-container {
+        height: 375px;
+    }
+
+    .card-link {
+        margin-top: 25px;
+    }
+
+    .card-link p {
+        font-size: 30px;
+    }
+
+    .hero-section-page-2 {
+        height: 735px;
+    }
+
+    .hero-title-page-2  {
+        font-size: 120px;
+        margin-top: 80px;
+    }
+
+    .feauters {
+        grid-template-columns: 4.5fr 4fr 4.5fr;
+        gap: 16px;
+        padding: 40px 80px 0 80px;
+    }
+
+    .feauters-col {
+        gap: 16px;
+    }
+
+    .feauters-card-tall {
+        height: auto;
+        min-height: 420px;
+    }
+
+    .feauters-card-mid {
+        height: auto;
+        min-height: 400px;
+    }
+
+    .feauters-card-short {
+        height: auto;
+        min-height: 300px;
+    }
+
+    .feauters-card {
+        padding: 32px 28px;
+        gap: 28px;
+    }
+
+    .feauters-card-with-icons {
+        padding: 28px 28px;
+        gap: 20px;
+    }
+
+    .feauters-icons {
+        width: 40px;
+        height: 40px;
+        padding: 18px;
+    }
+
+    .feauters-card-icon-row-1 {
+        gap: 16px;
+        font-size: 16px;
+    }
+
+    .feauters-card-icon-row-2 {
+        gap: 16px;
+        margin-left: 50px;
+    }
+
+    .feauters-icons-text {
+        padding: 12px 24px;
+        font-size: 16px;
+    }
+
+    .feauters-card-icon-text-row {
+        gap: 12px;
+        margin-bottom: 14px;
+    }
+
+    .feauters-card-icon-text-row p {
+        font-size: 16px;
+    }
+
+    .feauters-card-icons-text {
+        font-size: 16px;
+    }
+
+    .feauters-card-title p {
+        font-size: 24px;
+    }
+
+    .feauters-card-text p {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    .CTA-page-3 {
+        padding: 75px 133px 0 133px;
+        width: 100%;
+    }
+
+    .courses-page-3 {
+        margin-top: -50px;
+    }
+
+    .hero-section-page-3 {
+        height: 735px;        
+    }
+}

@@ -1,11 +1,22 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.CTA-circle {
+  transition: background-color 0.3s ease;
+}
 
 .CTA-circle:hover {
-    background-color: var(--color-black);
+  background-color: var(--color-black);
+}
+
+.CTA-circle-page-2 {
+  transition: background-color 0.3s ease;
 }
 
 .CTA-circle-page-2:hover {
-    background-color: var(--color-white);
-    color: var(--color-black);
+  background-color: var(--color-white);
+  color: var(--color-black);
 }
 
 .courses-card {
@@ -13,34 +24,116 @@
 }
 
 .courses-card:hover {
-  transform: scale(1.05);  
+  transform: scale(1.07);  
 }
 
-/* .hero-section background-image {
-  transition: transform 0.4s ease;     
+.about-left p {
+  transition: font-size 0.4s ease; 
 }
 
-.hero-section:hover {
-  transform: scale(1.05);  
-} */
-
-/* .hero-section::before {
-    position: absolute;
-    overflow: hidden;
-    background-image: url(../img/background-hero.png);
-    background-size: cover;
-    background-position: center;
-    width: 100%; 
-    height: 100%;
-    transition: transform 0.4s ease;
+.about-left:hover p {
+  font-size: 45px;
 }
 
-.hero-section:hover::before {
-    transform: scale(1.05);  
+.about-right-link p {
+  color: var(--color-black);
+  transition: color 0.3s ease;  
 }
- */
+
+.about-right-link:hover p {
+  color: var(--color-primary);
+}
+
+.courses-button {
+    transition: transform 0.4s ease; 
+}
+
+.courses-button:hover {
+    transform: scale(1.15);
+}
+
+.big-footer-text {
+  will-change: transform; 
+}
+
+.big-footer-text-page-2 {
+  will-change: transform;   
+}
 
 
+.footer,
+.footer-paje-2 {  
+  overflow: hidden;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+.hero-title-page-2 p {
+    transition: font-size 0.4s ease;
+}
+
+.hero-title-page-2:hover p {
+    font-size: 150px;
+}
 
 
+.hero-title-page-2 {
+ animation: slide-up 1s ease-out both;
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(120px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.feauters-card-title p,
+.feauters-card-text p {
+  transition: font-size 0.4s ease;
+}
+
+.feauters-card:hover .feauters-card-title p {
+  font-size: 32px;  
+  color: rgb(162, 194, 217);
+}
+
+.feauters-card:hover .feauters-card-text p {
+  font-size: 22px;  
+}
+
+.feauters-card-with-icons:hover .feauters-card-title p {
+  font-size: 30px;
+  color: rgb(162, 194, 217);
+}
+
+.feauters-card-with-icons:hover .feauters-card-text p {
+  font-size: 22px;
+}
+
+.hero-title p {
+  transition: font-size 0.4s ease;    
+}
+
+.hero-title:hover p {
+    font-size: 400px;
+}
+
+.hero-title-page-3 p {
+    transition: font-size 0.4s ease;
+}
+
+.hero-title-page-3:hover p {
+    font-size: 100px;
+}
+
+.hero-title-page-3 {
+ animation: slide-up 1s ease-out both;
+}
 
